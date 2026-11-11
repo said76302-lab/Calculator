@@ -1,0 +1,46 @@
+<resources>
+    <string name="app_name">Skaičiuotuvas</string>
+    <string name="standard_title">Standartinis</string>
+    <string name="history_title">Istorija</string>
+    <string name="history_empty">Istorijos dar nėra</string>
+    <string name="clear_history">Išvalyti istoriją</string>
+
+    <string name="error_divide_zero">Dalyba iš nulio negalima</string>
+    <string name="error_invalid_input">Klaidinga įvestis</string>
+
+    <!-- Keypad buttons -->
+    <string name="btn_percent">%</string>
+    <string name="btn_clear_entry">CE</string>
+    <string name="btn_clear">C</string>
+    <string name="btn_backspace">⌫</string>
+    <string name="btn_reciprocal">1/x</string>
+    <string name="btn_square">x²</string>
+    <string name="btn_sqrt">²√x</string>
+    <string name="btn_divide">÷</string>
+    <string name="btn_multiply">×</string>
+    <string name="btn_subtract">−</string>
+    <string name="btn_add">+</string>
+    <string name="btn_equals">=</string>
+    <string name="btn_negate">+/−</string>
+    <string name="btn_decimal">,</string>
+
+    <!-- Digits -->
+    <string name="btn_0">0</string>
+    <string name="btn_1">1</string>
+    <string name="btn_2">2</string>
+    <string name="btn_3">3</string>
+    <string name="btn_4">4</string>
+    <string name="btn_5">5</string>
+    <string name="btn_6">6</string>
+    <string name="btn_7">7</string>
+    <string name="btn_8">8</string>
+    <string name="btn_9">9</string>
+
+    <!-- Memory buttons -->
+    <string name="btn_mc">MC</string>
+    <string name="btn_mr">MR</string>
+    <string name="btn_m_plus">M+</string>
+    <string name="btn_m_minus">M−</string>
+    <string name="btn_ms">MS</string>
+    <string name="btn_m_menu">M▾</string>
+</resources>

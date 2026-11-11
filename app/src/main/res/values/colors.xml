@@ -2,4 +2,18 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <!-- Windows Calculator Theme Colors -->
+    <color name="calc_bg">#FFF3F3F3</color>
+    <color name="calc_btn_digit_bg">#FFFFFFFF</color>
+    <color name="calc_btn_digit_pressed">#FFEBEBEB</color>
+    <color name="calc_btn_op_bg">#FFF9F9F9</color>
+    <color name="calc_btn_op_pressed">#FFE5E5E5</color>
+    <color name="calc_btn_equals_bg">#FF0067C0</color>
+    <color name="calc_btn_equals_pressed">#FF005A9E</color>
+    <color name="calc_text_primary">#FF1C1C1C</color>
+    <color name="calc_text_secondary">#FF606060</color>
+    <color name="calc_text_white">#FFFFFFFF</color>
+    <color name="calc_history_bg">#FFF9F9F9</color>
+    <color name="calc_divider">#FFE0E0E0</color>
 </resources>
